@@ -96,7 +96,7 @@ export function TabiqueriaCalculator({
             hint="Altura estándar vivienda en Chile: 2,40 m."
             onChange={(v) => update('height', v)}
           />
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
             <NumberField
               id="tabique-doors"
               label="Puertas"
@@ -301,7 +301,7 @@ export function TabiqueriaCalculator({
               id="tabique-aislacion"
               value={value.insulation}
               onChange={(e) => update('insulation', e.target.value as InsulationType)}
-              className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-700/15 min-h-[44px]"
+              className="w-full px-3 py-2.5 text-base sm:text-sm bg-white border border-slate-300 rounded-lg text-slate-900 focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-700/15 min-h-[44px]"
             >
               <option value="none">Sin aislación</option>
               <option value="mineral50">Lana mineral 50 mm (rollo 12 m²)</option>

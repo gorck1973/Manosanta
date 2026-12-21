@@ -96,7 +96,7 @@ export function PinturaCalculator({
 
           {value.mode === 'room' ? (
             <>
-              <div className="grid grid-cols-2 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
                 <NumberField
                   id="pintura-largo"
                   label="Largo pieza"
@@ -153,7 +153,7 @@ export function PinturaCalculator({
             onChange={(v) => update('height', v)}
           />
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
             <NumberField
               id="pintura-puertas"
               label="Puertas"
@@ -189,7 +189,7 @@ export function PinturaCalculator({
               id="pintura-tipo"
               value={value.paintType}
               onChange={(e) => update('paintType', e.target.value as PaintType)}
-              className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-700/15 min-h-[44px]"
+              className="w-full px-3 py-2.5 text-base sm:text-sm bg-white border border-slate-300 rounded-lg text-slate-900 focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-700/15 min-h-[44px]"
             >
               <option value="latex">Látex Interior (~35 m²/galón)</option>
               <option value="esmalte_agua">Esmalte al Agua (~32 m²/galón)</option>
@@ -216,7 +216,7 @@ export function PinturaCalculator({
                   includePrimer: next === 'nueva' ? true : value.includePrimer,
                 });
               }}
-              className="w-full px-3 py-2.5 text-sm bg-white border border-slate-300 rounded-lg text-slate-900 focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-700/15 min-h-[44px]"
+              className="w-full px-3 py-2.5 text-base sm:text-sm bg-white border border-slate-300 rounded-lg text-slate-900 focus:outline-none focus:border-blue-700 focus:ring-2 focus:ring-blue-700/15 min-h-[44px]"
             >
               <option value="lisa">Lisa ya pintada (consumo normal)</option>
               <option value="nueva">Nueva / yeso-cartón o estuco liso</option>
